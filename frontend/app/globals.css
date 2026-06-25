@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: 79 70 229;
+    --color-primary-light: 99 102 241;
+    --color-primary-dark: 67 56 202;
+    --color-accent: 6 182 212;
+    --color-accent-light: 34 211 238;
+    --color-warm: 245 158 11;
+    --color-warm-light: 251 191 36;
+    --color-bg: 248 250 252;
+    --color-surface: 255 255 255;
+    --color-border: 226 232 240;
+    --color-text: 15 23 42;
+    --color-text-muted: 100 116 139;
+    --radius: 0.75rem;
+    --radius-sm: 0.5rem;
+  }
+  .dark {
+    --color-bg: 2 6 23;
+    --color-surface: 15 23 42;
+    --color-border: 30 41 59;
+    --color-text: 241 245 249;
+    --color-text-muted: 148 163 184;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background-color: rgb(var(--color-bg));
+    color: rgb(var(--color-text));
+    font-family: var(--font-sans, system-ui, sans-serif);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  html { scroll-behavior: smooth; }
+}
+
+@layer components {
+  .card {
+    background-color: rgb(var(--color-surface));
+    border: 1px solid rgb(var(--color-border));
+    border-radius: var(--radius);
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgb(0 0 0 / 0.12); }
+
+  .btn-primary {
+    background-color: rgb(var(--color-primary));
+    color: white;
+    border-radius: var(--radius-sm);
+    padding: 0.625rem 1.25rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background-color 0.2s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-primary:hover { background-color: rgb(var(--color-primary-dark)); }
+
+  .btn-outline {
+    border: 1.5px solid rgb(var(--color-primary));
+    color: rgb(var(--color-primary));
+    border-radius: var(--radius-sm);
+    padding: 0.625rem 1.25rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+    background: transparent;
+    cursor: pointer;
+  }
+  .btn-outline:hover { background-color: rgb(var(--color-primary)); color: white; }
+
+  .input {
+    background-color: rgb(var(--color-surface));
+    border: 1.5px solid rgb(var(--color-border));
+    color: rgb(var(--color-text));
+    border-radius: var(--radius-sm);
+    width: 100%;
+    padding: 0.625rem 1rem;
+    font-size: 0.875rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .input:focus { border-color: rgb(var(--color-primary)); box-shadow: 0 0 0 3px rgb(var(--color-primary) / 0.15); }
+
+  .container-wide { max-width: 1400px; margin: 0 auto; padding: 0 1.5rem; }
+
+  .skeleton {
+    background: linear-gradient(90deg, rgb(var(--color-border)) 25%, rgb(var(--color-surface)) 50%, rgb(var(--color-border)) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: var(--radius-sm);
+  }
+  @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+  .text-gradient {
+    background: linear-gradient(135deg, rgb(var(--color-primary)), rgb(var(--color-accent)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .gradient-primary { background: linear-gradient(135deg, rgb(var(--color-primary)), rgb(var(--color-accent))); }
+
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.625rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: rgb(var(--color-text-muted));
+    transition: all 0.15s;
+    text-decoration: none;
+  }
+  .sidebar-link:hover { background-color: rgb(var(--color-primary) / 0.1); color: rgb(var(--color-primary)); }
+  .sidebar-link.active { background-color: rgb(var(--color-primary)); color: white; }
+
+  .section-title { font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700; letter-spacing: -0.025em; color: rgb(var(--color-text)); }
+  .section-subtitle { font-size: 1.125rem; color: rgb(var(--color-text-muted)); margin-top: 0.75rem; max-width: 42rem; margin-left: auto; margin-right: auto; }
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgb(var(--color-border)); border-radius: 3px; }
