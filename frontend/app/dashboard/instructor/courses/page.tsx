@@ -1,3 +1,4 @@
+'use client';
 import DashboardSidebar from '@/components/dashboard/DashboardSidebar';
 import CourseContentGenerator from '@/components/ai/CourseContentGenerator';
 import { LayoutDashboard, BookOpen, BarChart3, User, Sparkles } from 'lucide-react';

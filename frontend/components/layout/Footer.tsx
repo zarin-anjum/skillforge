@@ -28,7 +28,7 @@ export default function Footer() {
           {[
             { title: 'Platform', links: [{ label: 'Browse Courses', href: '/courses' }, { label: 'For Instructors', href: '/dashboard/instructor' }, { label: 'Become an Instructor', href: '/sign-up' }] },
             { title: 'Company', links: [{ label: 'About Us', href: '/about' }, { label: 'Blog', href: '/blog' }, { label: 'Contact', href: '/contact' }] },
-            { title: 'Support', links: [{ label: 'FAQ', href: '/faq' }, { label: 'Help Center', href: '/contact' }, { label: 'Privacy Policy', href: '#' }, { label: 'Terms of Service', href: '#' }] },
+            { title: 'Support', links: [{ label: 'FAQ', href: '/faq' }, { label: 'Help Center', href: '/contact' }, { label: 'Privacy Policy', href: '/privacy' }, { label: 'Terms of Service', href: '/terms' }] },
           ].map(({ title, links }) => (
             <div key={title}>
               <h4 className="font-semibold mb-4 text-sm">{title}</h4>

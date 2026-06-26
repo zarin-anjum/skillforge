@@ -1,3 +1,4 @@
+'use client';
 import DashboardSidebar from '@/components/dashboard/DashboardSidebar';
 import { LayoutDashboard, Users, BookOpen, BarChart3, Star, Shield } from 'lucide-react';
 

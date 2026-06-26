@@ -14,7 +14,6 @@ export default function HeroSection() {
 
   return (
     <section className="relative overflow-hidden" style={{ minHeight: '65vh', background: 'linear-gradient(135deg, rgb(var(--color-bg)) 0%, rgb(var(--color-surface)) 100%)' }}>
-      {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full opacity-10" style={{ background: 'rgb(var(--color-primary))' }} />
         <div className="absolute -bottom-20 -left-20 w-72 h-72 rounded-full opacity-10" style={{ background: 'rgb(var(--color-accent))' }} />
@@ -39,9 +38,6 @@ export default function HeroSection() {
           <Link href="/courses" className="btn-primary text-base px-8 py-3">
             Explore Courses <ArrowRight className="w-5 h-5" />
           </Link>
-          <button className="btn-outline text-base px-8 py-3 flex items-center gap-2">
-            <Play className="w-5 h-5" /> Watch Demo
-          </button>
         </div>
 
         {/* Trust indicators */}

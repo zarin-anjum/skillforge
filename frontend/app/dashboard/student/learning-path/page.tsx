@@ -1,3 +1,4 @@
+'use client';
 import DashboardSidebar from '@/components/dashboard/DashboardSidebar';
 import LearningPathGenerator from '@/components/ai/LearningPathGenerator';
 import { LayoutDashboard, BookOpen, Route, MessageSquare, User } from 'lucide-react';
