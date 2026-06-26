@@ -83,7 +83,7 @@ skillforge/
 - Node.js 18+
 - MongoDB Atlas account (or local MongoDB)
 - Clerk account
-- Anthropic API key
+- Google Gemini API key (free at aistudio.google.com)
 
 ### Backend
 
@@ -110,9 +110,9 @@ npm run dev                        # Starts on :3000
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | admin@skillforge.dev | Admin@123 |
-| Instructor | instructor@skillforge.dev | Teach@123 |
-| Student | student@skillforge.dev | Learn@123 |
+| Admin | admin@skillforge.dev | adminControl@123 |
+| Instructor | instructor@skillforge.dev | teachInstructor@123 |
+| Student | student@skillforge.dev | learnStudent@123 |
 
 > Create these users in Clerk dashboard and assign roles via `publicMetadata: { role: "admin" }` etc., or use the Admin > Users panel to update roles after first sign-in.
 
@@ -147,8 +147,3 @@ Set env vars in Vercel dashboard.
 | Cyan | `#06B6D4` | Accent — highlights, charts |
 | Amber | `#F59E0B` | Warm — ratings, badges, warnings |
 | Slate | `#0F172A / #F8FAFC` | Neutral — backgrounds, text |
-
----
-
-## License
-MIT
