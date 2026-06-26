@@ -1,6 +1,6 @@
 # SkillForge — AI-Powered Learning Platform
 
-A full-stack, production-quality online course platform built with Next.js 14, Express.js, MongoDB, Clerk Auth, and Claude AI.
+A full-stack, production-quality online course platform built with Next.js 14, Express.js, MongoDB, Clerk Auth, and Gemini AI.
 
 ---
 
@@ -11,7 +11,7 @@ A full-stack, production-quality online course platform built with Next.js 14, E
 | Frontend | Next.js 14 (App Router), TypeScript, Tailwind CSS, TanStack Query, Zustand, React Hook Form + Zod |
 | Backend | Node.js, Express.js, TypeScript, MongoDB + Mongoose |
 | Auth | Clerk (Google OAuth + email, RBAC) |
-| AI | Anthropic Claude (claude-sonnet-4-6) |
+| AI | Google Gemini (gemini-1.5-flash) |
 | Charts | Recharts |
 | Deployment | Vercel (frontend) + Render/Railway (backend) + MongoDB Atlas |
 
